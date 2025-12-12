@@ -1,0 +1,482 @@
+{
+    "metadata": {
+        "version": "1.0.0",
+        "ultimaActualizacion": "2025-12-11T12:00:00.000Z",
+        "totalEnlaces": 20,
+        "totalCategorias": 6,
+        "configuracion": {
+            "enlacesPorPagina": 20,
+            "ordenDefault": "fechaCreacion",
+            "direccionDefault": "desc",
+            "mostrarDescripciones": true,
+            "mostrarVisitas": true,
+            "permitirRegistro": true
+        }
+    },
+    "categorias": [
+        {
+            "id": "cat-001",
+            "nombre": "Tecnología",
+            "descripcion": "Enlaces relacionados con tecnología, desarrollo y programación",
+            "color": "#3498db",
+            "icono": "💻",
+            "orden": 1,
+            "activa": true,
+            "fechaCreacion": "2025-12-01T10:00:00.000Z"
+        },
+        {
+            "id": "cat-002",
+            "nombre": "Educación",
+            "descripcion": "Recursos educativos, cursos online y tutoriales",
+            "color": "#2ecc71",
+            "icono": "📚",
+            "orden": 2,
+            "activa": true,
+            "fechaCreacion": "2025-12-01T10:00:00.000Z"
+        },
+        {
+            "id": "cat-003",
+            "nombre": "Entretenimiento",
+            "descripcion": "Juegos, streaming, música y ocio",
+            "color": "#e74c3c",
+            "icono": "🎮",
+            "orden": 3,
+            "activa": true,
+            "fechaCreacion": "2025-12-01T10:00:00.000Z"
+        },
+        {
+            "id": "cat-004",
+            "nombre": "Redes Sociales",
+            "descripcion": "Plataformas de redes sociales y comunicación",
+            "color": "#9b59b6",
+            "icono": "📱",
+            "orden": 4,
+            "activa": true,
+            "fechaCreacion": "2025-12-01T10:00:00.000Z"
+        },
+        {
+            "id": "cat-005",
+            "nombre": "Noticias",
+            "descripcion": "Medios de comunicación y portales de noticias",
+            "color": "#e67e22",
+            "icono": "📰",
+            "orden": 5,
+            "activa": true,
+            "fechaCreacion": "2025-12-01T10:00:00.000Z"
+        },
+        {
+            "id": "cat-006",
+            "nombre": "Herramientas",
+            "descripcion": "Utilidades y herramientas online",
+            "color": "#1abc9c",
+            "icono": "🔧",
+            "orden": 6,
+            "activa": true,
+            "fechaCreacion": "2025-12-01T10:00:00.000Z"
+        }
+    ],
+    "enlaces": [
+        {
+            "id": "enl-001",
+            "url": "https://github.com",
+            "titulo": "GitHub",
+            "descripcion": "Plataforma de desarrollo colaborativo y control de versiones con Git",
+            "categoriaId": "cat-001",
+            "tags": [
+                "desarrollo",
+                "git",
+                "código",
+                "open-source"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-01T10:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": true,
+            "visitas": 245,
+            "metadata": {}
+        },
+        {
+            "id": "enl-002",
+            "url": "https://stackoverflow.com",
+            "titulo": "Stack Overflow",
+            "descripcion": "Comunidad de preguntas y respuestas para programadores",
+            "categoriaId": "cat-001",
+            "tags": [
+                "programación",
+                "comunidad",
+                "ayuda",
+                "desarrollo"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-01T11:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": true,
+            "visitas": 189,
+            "metadata": {}
+        },
+        {
+            "id": "enl-003",
+            "url": "https://developer.mozilla.org",
+            "titulo": "MDN Web Docs",
+            "descripcion": "Documentación completa para desarrolladores web (HTML, CSS, JavaScript)",
+            "categoriaId": "cat-001",
+            "tags": [
+                "documentación",
+                "web",
+                "html",
+                "css",
+                "javascript"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-02T09:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": true,
+            "visitas": 156,
+            "metadata": {}
+        },
+        {
+            "id": "enl-004",
+            "url": "https://www.npmjs.com",
+            "titulo": "npm",
+            "descripcion": "Registro de paquetes para JavaScript y Node.js",
+            "categoriaId": "cat-001",
+            "tags": [
+                "nodejs",
+                "paquetes",
+                "javascript",
+                "desarrollo"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-02T10:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": false,
+            "visitas": 98,
+            "metadata": {}
+        },
+        {
+            "id": "enl-005",
+            "url": "https://www.coursera.org",
+            "titulo": "Coursera",
+            "descripcion": "Plataforma de cursos online de universidades de todo el mundo",
+            "categoriaId": "cat-002",
+            "tags": [
+                "cursos",
+                "universidad",
+                "certificados",
+                "online"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-03T08:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": true,
+            "visitas": 134,
+            "metadata": {}
+        },
+        {
+            "id": "enl-006",
+            "url": "https://www.udemy.com",
+            "titulo": "Udemy",
+            "descripcion": "Marketplace de cursos online sobre cualquier tema",
+            "categoriaId": "cat-002",
+            "tags": [
+                "cursos",
+                "aprendizaje",
+                "online",
+                "skills"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-03T09:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": false,
+            "visitas": 112,
+            "metadata": {}
+        },
+        {
+            "id": "enl-007",
+            "url": "https://www.khanacademy.org",
+            "titulo": "Khan Academy",
+            "descripcion": "Educación gratuita de clase mundial para cualquier persona",
+            "categoriaId": "cat-002",
+            "tags": [
+                "educación",
+                "gratuito",
+                "matemáticas",
+                "ciencias"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-03T10:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": true,
+            "visitas": 87,
+            "metadata": {}
+        },
+        {
+            "id": "enl-008",
+            "url": "https://www.duolingo.com",
+            "titulo": "Duolingo",
+            "descripcion": "Aprende idiomas de forma gratuita y divertida",
+            "categoriaId": "cat-002",
+            "tags": [
+                "idiomas",
+                "aprendizaje",
+                "gratuito",
+                "gamificación"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-04T08:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": false,
+            "visitas": 76,
+            "metadata": {}
+        },
+        {
+            "id": "enl-009",
+            "url": "https://www.youtube.com",
+            "titulo": "YouTube",
+            "descripcion": "Plataforma de videos más grande del mundo",
+            "categoriaId": "cat-003",
+            "tags": [
+                "videos",
+                "streaming",
+                "música",
+                "entretenimiento"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-04T09:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": true,
+            "visitas": 312,
+            "metadata": {}
+        },
+        {
+            "id": "enl-010",
+            "url": "https://www.netflix.com",
+            "titulo": "Netflix",
+            "descripcion": "Servicio de streaming de películas y series",
+            "categoriaId": "cat-003",
+            "tags": [
+                "streaming",
+                "películas",
+                "series",
+                "entretenimiento"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-04T10:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": false,
+            "visitas": 198,
+            "metadata": {}
+        },
+        {
+            "id": "enl-011",
+            "url": "https://www.spotify.com",
+            "titulo": "Spotify",
+            "descripcion": "Servicio de streaming de música y podcasts",
+            "categoriaId": "cat-003",
+            "tags": [
+                "música",
+                "streaming",
+                "podcasts",
+                "audio"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-05T08:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": true,
+            "visitas": 167,
+            "metadata": {}
+        },
+        {
+            "id": "enl-012",
+            "url": "https://www.twitch.tv",
+            "titulo": "Twitch",
+            "descripcion": "Plataforma de streaming en vivo para gamers y creadores",
+            "categoriaId": "cat-003",
+            "tags": [
+                "streaming",
+                "gaming",
+                "directo",
+                "comunidad"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-05T09:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": false,
+            "visitas": 143,
+            "metadata": {}
+        },
+        {
+            "id": "enl-013",
+            "url": "https://twitter.com",
+            "titulo": "X (Twitter)",
+            "descripcion": "Red social de microblogging y noticias en tiempo real",
+            "categoriaId": "cat-004",
+            "tags": [
+                "social",
+                "noticias",
+                "microblogging",
+                "tendencias"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-05T10:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": true,
+            "visitas": 234,
+            "metadata": {}
+        },
+        {
+            "id": "enl-014",
+            "url": "https://www.linkedin.com",
+            "titulo": "LinkedIn",
+            "descripcion": "Red social profesional para networking y empleo",
+            "categoriaId": "cat-004",
+            "tags": [
+                "profesional",
+                "empleo",
+                "networking",
+                "carrera"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-06T08:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": true,
+            "visitas": 178,
+            "metadata": {}
+        },
+        {
+            "id": "enl-015",
+            "url": "https://www.instagram.com",
+            "titulo": "Instagram",
+            "descripcion": "Red social de fotos y videos cortos",
+            "categoriaId": "cat-004",
+            "tags": [
+                "fotos",
+                "social",
+                "stories",
+                "reels"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-06T09:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": false,
+            "visitas": 201,
+            "metadata": {}
+        },
+        {
+            "id": "enl-016",
+            "url": "https://www.bbc.com/news",
+            "titulo": "BBC News",
+            "descripcion": "Noticias internacionales de la BBC",
+            "categoriaId": "cat-005",
+            "tags": [
+                "noticias",
+                "internacional",
+                "actualidad",
+                "periodismo"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-06T10:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": true,
+            "visitas": 89,
+            "metadata": {}
+        },
+        {
+            "id": "enl-017",
+            "url": "https://www.elpais.com",
+            "titulo": "El País",
+            "descripcion": "Diario de noticias en español",
+            "categoriaId": "cat-005",
+            "tags": [
+                "noticias",
+                "español",
+                "actualidad",
+                "españa"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-07T08:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": false,
+            "visitas": 67,
+            "metadata": {}
+        },
+        {
+            "id": "enl-018",
+            "url": "https://www.canva.com",
+            "titulo": "Canva",
+            "descripcion": "Herramienta de diseño gráfico online fácil de usar",
+            "categoriaId": "cat-006",
+            "tags": [
+                "diseño",
+                "gráficos",
+                "plantillas",
+                "creatividad"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-07T09:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": true,
+            "visitas": 145,
+            "metadata": {}
+        },
+        {
+            "id": "enl-019",
+            "url": "https://www.notion.so",
+            "titulo": "Notion",
+            "descripcion": "Espacio de trabajo todo en uno para notas, tareas y bases de datos",
+            "categoriaId": "cat-006",
+            "tags": [
+                "productividad",
+                "notas",
+                "organización",
+                "colaboración"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-07T10:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": true,
+            "visitas": 123,
+            "metadata": {}
+        },
+        {
+            "id": "enl-020",
+            "url": "https://www.figma.com",
+            "titulo": "Figma",
+            "descripcion": "Herramienta de diseño de interfaces colaborativa",
+            "categoriaId": "cat-006",
+            "tags": [
+                "diseño",
+                "UI",
+                "UX",
+                "colaboración",
+                "prototipado"
+            ],
+            "imagen": null,
+            "fechaCreacion": "2025-12-08T08:00:00.000Z",
+            "fechaModificacion": null,
+            "activo": true,
+            "destacado": true,
+            "visitas": 156,
+            "metadata": {}
+        }
+    ]
+}

@@ -1,0 +1,79 @@
+{
+    "metadata": {
+        "version": "1.0.0",
+        "ultimaActualizacion": "2025-12-12T10:00:00.000Z",
+        "totalEnlaces": 0,
+        "totalCategorias": 6,
+        "configuracion": {
+            "enlacesPorPagina": 20,
+            "ordenDefault": "fechaCreacion",
+            "direccionDefault": "desc",
+            "mostrarDescripciones": true,
+            "mostrarVisitas": true,
+            "permitirRegistro": true
+        }
+    },
+    "categorias": [
+        {
+            "id": "cat-001",
+            "nombre": "Tecnología",
+            "descripcion": "Enlaces relacionados con tecnología, desarrollo y programación",
+            "color": "#3498db",
+            "icono": "💻",
+            "orden": 1,
+            "activa": true,
+            "fechaCreacion": "2025-12-01T10:00:00.000Z"
+        },
+        {
+            "id": "cat-002",
+            "nombre": "Educación",
+            "descripcion": "Recursos educativos, cursos online y tutoriales",
+            "color": "#2ecc71",
+            "icono": "📚",
+            "orden": 2,
+            "activa": true,
+            "fechaCreacion": "2025-12-01T10:00:00.000Z"
+        },
+        {
+            "id": "cat-003",
+            "nombre": "Entretenimiento",
+            "descripcion": "Juegos, streaming, música y ocio",
+            "color": "#e74c3c",
+            "icono": "🎮",
+            "orden": 3,
+            "activa": true,
+            "fechaCreacion": "2025-12-01T10:00:00.000Z"
+        },
+        {
+            "id": "cat-004",
+            "nombre": "Redes Sociales",
+            "descripcion": "Plataformas de redes sociales y comunicación",
+            "color": "#9b59b6",
+            "icono": "📱",
+            "orden": 4,
+            "activa": true,
+            "fechaCreacion": "2025-12-01T10:00:00.000Z"
+        },
+        {
+            "id": "cat-005",
+            "nombre": "Noticias",
+            "descripcion": "Medios de comunicación y portales de noticias",
+            "color": "#e67e22",
+            "icono": "📰",
+            "orden": 5,
+            "activa": true,
+            "fechaCreacion": "2025-12-01T10:00:00.000Z"
+        },
+        {
+            "id": "cat-006",
+            "nombre": "Herramientas",
+            "descripcion": "Utilidades y herramientas online",
+            "color": "#1abc9c",
+            "icono": "🔧",
+            "orden": 6,
+            "activa": true,
+            "fechaCreacion": "2025-12-01T10:00:00.000Z"
+        }
+    ],
+    "enlaces": []
+}

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Directorio de Enlaces - Organiza y gestiona tus URLs favoritas por categorías">
+    <title>🔗 Directorio de Enlaces</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header__container">
+            <h1 class="header__title">🔗 Directorio de Enlaces</h1>
+            <div class="header__search">
+                <input type="search" id="searchInput" class="search__input" placeholder="Buscar enlaces..."
+                    aria-label="Buscar enlaces">
+                <button class="search__btn" aria-label="Buscar">
+                    🔍
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Categorías -->
+        <section class="categorias" aria-labelledby="categorias-title">
+            <h2 id="categorias-title" class="categorias__title">Categorías</h2>
+            <div class="categorias__list" id="categoriasList">
+                <!-- Las categorías se cargarán dinámicamente -->
+                <button class="categoria__btn categoria__btn--active" data-categoria="todas">
+                    📋 Todas
+                </button>
+            </div>
+        </section>
+
+        <!-- Acciones -->
+        <section class="acciones">
+            <button class="btn btn--primary" id="btnAgregarEnlace">
+                ➕ Agregar Enlace
+            </button>
+        </section>
+
+        <!-- Grid de Enlaces -->
+        <section class="enlaces" aria-labelledby="enlaces-title">
+            <h2 id="enlaces-title" class="visually-hidden">Lista de Enlaces</h2>
+            <div class="enlaces__grid" id="enlacesGrid">
+                <!-- Los enlaces se cargarán dinámicamente -->
+                <div class="enlaces__empty" id="enlacesEmpty">
+                    <p>📭 No hay enlaces todavía</p>
+                    <p>¡Agrega tu primer enlace!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal: Agregar/Editar Enlace -->
+    <div class="modal" id="modalEnlace" aria-hidden="true">
+        <div class="modal__overlay" data-close-modal></div>
+        <div class="modal__content" role="dialog" aria-labelledby="modal-title">
+            <header class="modal__header">
+                <h2 id="modal-title" class="modal__title">Agregar Enlace</h2>
+                <button class="modal__close" data-close-modal aria-label="Cerrar">✕</button>
+            </header>
+            <form class="modal__form" id="formEnlace">
+                <div class="form__group">
+                    <label for="enlaceUrl" class="form__label">URL *</label>
+                    <input type="url" id="enlaceUrl" class="form__input" placeholder="https://ejemplo.com" required>
+                    <span class="form__error" id="errorUrl"></span>
+                </div>
+
+                <div class="form__group">
+                    <label for="enlaceTitulo" class="form__label">Título *</label>
+                    <input type="text" id="enlaceTitulo" class="form__input" placeholder="Nombre del sitio"
+                        maxlength="100" required>
+                    <span class="form__error" id="errorTitulo"></span>
+                </div>
+
+                <div class="form__group">
+                    <label for="enlaceDescripcion" class="form__label">Descripción</label>
+                    <textarea id="enlaceDescripcion" class="form__textarea"
+                        placeholder="Breve descripción del enlace..." maxlength="500" rows="3"></textarea>
+                </div>
+
+                <div class="form__group">
+                    <label for="enlaceCategoria" class="form__label">Categoría *</label>
+                    <select id="enlaceCategoria" class="form__select" required>
+                        <option value="">Selecciona una categoría</option>
+                        <!-- Opciones cargadas dinámicamente -->
+                    </select>
+                </div>
+
+                <div class="form__group">
+                    <label for="enlaceTags" class="form__label">Etiquetas</label>
+                    <input type="text" id="enlaceTags" class="form__input"
+                        placeholder="desarrollo, web, útil (separadas por comas)">
+                    <span class="form__hint">Separa las etiquetas con comas</span>
+                </div>
+
+                <input type="hidden" id="enlaceId">
+
+                <div class="form__actions">
+                    <button type="button" class="btn btn--secondary" data-close-modal>
+                        Cancelar
+                    </button>
+                    <button type="submit" class="btn btn--primary">
+                        Guardar
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal: Confirmar Eliminación -->
+    <div class="modal" id="modalConfirmar" aria-hidden="true">
+        <div class="modal__overlay" data-close-modal></div>
+        <div class="modal__content modal__content--small" role="alertdialog" aria-labelledby="confirm-title">
+            <header class="modal__header">
+                <h2 id="confirm-title" class="modal__title">⚠️ Confirmar Eliminación</h2>
+                <button class="modal__close" data-close-modal aria-label="Cerrar">✕</button>
+            </header>
+            <div class="modal__body">
+                <p>¿Estás seguro de que deseas eliminar el enlace "<span id="confirmEnlaceTitulo"></span>"?</p>
+                <p class="text--warning">Esta acción no se puede deshacer.</p>
+            </div>
+            <div class="modal__footer">
+                <button class="btn btn--secondary" data-close-modal>Cancelar</button>
+                <button class="btn btn--danger" id="btnConfirmarEliminar">Eliminar</button>
+            </div>
+            <input type="hidden" id="eliminarEnlaceId">
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>📚 Directorio de Enlaces v1.0.0 | Hecho con ❤️</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/utils.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/crud.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
